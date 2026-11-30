@@ -140,4 +140,9 @@ summary(glmInteraction)
 ```
 
 
+# Questions for feedback
+
+1. Am I using the regression model? How can I interpret if different species differ in their interaction with slope?
+
+2. What is the best way to visualize the relationship?
 
